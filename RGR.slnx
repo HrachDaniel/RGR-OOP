@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RGR/RGR.csproj" Id="955c7286-7394-4b10-a619-e9a4113ee020" />
+  <Project Path="RGR_Setup/RGR_Setup.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
